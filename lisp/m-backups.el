@@ -15,7 +15,7 @@
   (custom-file "~/.emacs.d/emacs-custom.el")
   :config
   (unless (file-exists-p custom-file)
-    (write-region "" nil custom-file))
+    (write-region ";;; -*- lexical-binding: t -*-\n" nil custom-file))
   (load custom-file))
 
 (provide 'm-backups)
